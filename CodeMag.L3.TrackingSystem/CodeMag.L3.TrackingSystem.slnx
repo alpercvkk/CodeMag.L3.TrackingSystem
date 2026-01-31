@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="CodeMag.L3.Business/CodeMag.L3.Business.csproj" />
+  <Project Path="CodeMag.L3.Core/CodeMag.L3.Core.csproj" />
+  <Project Path="CodeMag.L3.Data/CodeMag.L3.Data.csproj" />
+  <Project Path="CodeMag.L3.TrackingSystem/CodeMag.L3.TrackingSystem.csproj" />
+</Solution>

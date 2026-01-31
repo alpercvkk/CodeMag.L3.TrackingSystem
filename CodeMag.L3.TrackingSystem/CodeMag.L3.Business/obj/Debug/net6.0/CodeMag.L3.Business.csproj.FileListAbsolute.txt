@@ -1,0 +1,17 @@
+C:\Users\alper\source\repos\CodeMag.L3.TrackingSystem\CodeMag.L3.Business\bin\Debug\net6.0\CodeMag.L3.Business.deps.json
+C:\Users\alper\source\repos\CodeMag.L3.TrackingSystem\CodeMag.L3.Business\bin\Debug\net6.0\CodeMag.L3.Business.dll
+C:\Users\alper\source\repos\CodeMag.L3.TrackingSystem\CodeMag.L3.Business\bin\Debug\net6.0\CodeMag.L3.Business.pdb
+C:\Users\alper\source\repos\CodeMag.L3.TrackingSystem\CodeMag.L3.Business\bin\Debug\net6.0\CodeMag.L3.Core.dll
+C:\Users\alper\source\repos\CodeMag.L3.TrackingSystem\CodeMag.L3.Business\bin\Debug\net6.0\CodeMag.L3.Data.dll
+C:\Users\alper\source\repos\CodeMag.L3.TrackingSystem\CodeMag.L3.Business\bin\Debug\net6.0\CodeMag.L3.Core.pdb
+C:\Users\alper\source\repos\CodeMag.L3.TrackingSystem\CodeMag.L3.Business\bin\Debug\net6.0\CodeMag.L3.Data.pdb
+C:\Users\alper\source\repos\CodeMag.L3.TrackingSystem\CodeMag.L3.Business\obj\Debug\net6.0\CodeMag.L3.Business.csproj.AssemblyReference.cache
+C:\Users\alper\source\repos\CodeMag.L3.TrackingSystem\CodeMag.L3.Business\obj\Debug\net6.0\CodeMag.L3.Business.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\alper\source\repos\CodeMag.L3.TrackingSystem\CodeMag.L3.Business\obj\Debug\net6.0\CodeMag.L3.Business.AssemblyInfoInputs.cache
+C:\Users\alper\source\repos\CodeMag.L3.TrackingSystem\CodeMag.L3.Business\obj\Debug\net6.0\CodeMag.L3.Business.AssemblyInfo.cs
+C:\Users\alper\source\repos\CodeMag.L3.TrackingSystem\CodeMag.L3.Business\obj\Debug\net6.0\CodeMag.L3.Business.csproj.CoreCompileInputs.cache
+C:\Users\alper\source\repos\CodeMag.L3.TrackingSystem\CodeMag.L3.Business\obj\Debug\net6.0\CodeMag..B8232A12.Up2Date
+C:\Users\alper\source\repos\CodeMag.L3.TrackingSystem\CodeMag.L3.Business\obj\Debug\net6.0\CodeMag.L3.Business.dll
+C:\Users\alper\source\repos\CodeMag.L3.TrackingSystem\CodeMag.L3.Business\obj\Debug\net6.0\refint\CodeMag.L3.Business.dll
+C:\Users\alper\source\repos\CodeMag.L3.TrackingSystem\CodeMag.L3.Business\obj\Debug\net6.0\CodeMag.L3.Business.pdb
+C:\Users\alper\source\repos\CodeMag.L3.TrackingSystem\CodeMag.L3.Business\obj\Debug\net6.0\ref\CodeMag.L3.Business.dll

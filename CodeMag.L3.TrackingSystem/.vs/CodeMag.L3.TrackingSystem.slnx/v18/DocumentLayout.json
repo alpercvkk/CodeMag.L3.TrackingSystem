@@ -1,0 +1,85 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\alper\\source\\repos\\CodeMag.L3.TrackingSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{272DAC0C-DD29-0332-7723-87F6ACFAEA52}|CodeMag.L3.TrackingSystem\\CodeMag.L3.TrackingSystem.csproj|c:\\users\\alper\\source\\repos\\codemag.l3.trackingsystem\\codemag.l3.trackingsystem\\controllers\\workordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{272DAC0C-DD29-0332-7723-87F6ACFAEA52}|CodeMag.L3.TrackingSystem\\CodeMag.L3.TrackingSystem.csproj|solutionrelative:codemag.l3.trackingsystem\\controllers\\workordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD24BBBF-6277-E81F-3C88-090000582946}|CodeMag.L3.Core\\CodeMag.L3.Core.csproj|c:\\users\\alper\\source\\repos\\codemag.l3.trackingsystem\\codemag.l3.core\\dtos\\productcreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD24BBBF-6277-E81F-3C88-090000582946}|CodeMag.L3.Core\\CodeMag.L3.Core.csproj|solutionrelative:codemag.l3.core\\dtos\\productcreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD24BBBF-6277-E81F-3C88-090000582946}|CodeMag.L3.Core\\CodeMag.L3.Core.csproj|c:\\users\\alper\\source\\repos\\codemag.l3.trackingsystem\\codemag.l3.core\\dtos\\productlistdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD24BBBF-6277-E81F-3C88-090000582946}|CodeMag.L3.Core\\CodeMag.L3.Core.csproj|solutionrelative:codemag.l3.core\\dtos\\productlistdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{272DAC0C-DD29-0332-7723-87F6ACFAEA52}|CodeMag.L3.TrackingSystem\\CodeMag.L3.TrackingSystem.csproj|c:\\users\\alper\\source\\repos\\codemag.l3.trackingsystem\\codemag.l3.trackingsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{272DAC0C-DD29-0332-7723-87F6ACFAEA52}|CodeMag.L3.TrackingSystem\\CodeMag.L3.TrackingSystem.csproj|solutionrelative:codemag.l3.trackingsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 198,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProductCreateDto.cs",
+              "DocumentMoniker": "C:\\Users\\alper\\source\\repos\\CodeMag.L3.TrackingSystem\\CodeMag.L3.Core\\DTOs\\ProductCreateDto.cs",
+              "RelativeDocumentMoniker": "CodeMag.L3.Core\\DTOs\\ProductCreateDto.cs",
+              "ToolTip": "C:\\Users\\alper\\source\\repos\\CodeMag.L3.TrackingSystem\\CodeMag.L3.Core\\DTOs\\ProductCreateDto.cs",
+              "RelativeToolTip": "CodeMag.L3.Core\\DTOs\\ProductCreateDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-30T17:51:28.762Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProductListDto.cs",
+              "DocumentMoniker": "C:\\Users\\alper\\source\\repos\\CodeMag.L3.TrackingSystem\\CodeMag.L3.Core\\DTOs\\ProductListDto.cs",
+              "RelativeDocumentMoniker": "CodeMag.L3.Core\\DTOs\\ProductListDto.cs",
+              "ToolTip": "C:\\Users\\alper\\source\\repos\\CodeMag.L3.TrackingSystem\\CodeMag.L3.Core\\DTOs\\ProductListDto.cs",
+              "RelativeToolTip": "CodeMag.L3.Core\\DTOs\\ProductListDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-30T17:51:10.094Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\alper\\source\\repos\\CodeMag.L3.TrackingSystem\\CodeMag.L3.TrackingSystem\\Program.cs",
+              "RelativeDocumentMoniker": "CodeMag.L3.TrackingSystem\\Program.cs",
+              "ToolTip": "C:\\Users\\alper\\source\\repos\\CodeMag.L3.TrackingSystem\\CodeMag.L3.TrackingSystem\\Program.cs",
+              "RelativeToolTip": "CodeMag.L3.TrackingSystem\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-30T17:50:12.938Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "WorkOrderController.cs",
+              "DocumentMoniker": "C:\\Users\\alper\\source\\repos\\CodeMag.L3.TrackingSystem\\CodeMag.L3.TrackingSystem\\Controllers\\WorkOrderController.cs",
+              "RelativeDocumentMoniker": "CodeMag.L3.TrackingSystem\\Controllers\\WorkOrderController.cs",
+              "ToolTip": "C:\\Users\\alper\\source\\repos\\CodeMag.L3.TrackingSystem\\CodeMag.L3.TrackingSystem\\Controllers\\WorkOrderController.cs",
+              "RelativeToolTip": "CodeMag.L3.TrackingSystem\\Controllers\\WorkOrderController.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAowDYAAABeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-30T17:24:02.083Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

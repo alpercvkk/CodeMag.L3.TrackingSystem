@@ -1,0 +1,11 @@
+C:\Users\alper\source\repos\CodeMag.L3.TrackingSystem\CodeMag.L3.Core\bin\Debug\net6.0\CodeMag.L3.Core.deps.json
+C:\Users\alper\source\repos\CodeMag.L3.TrackingSystem\CodeMag.L3.Core\bin\Debug\net6.0\CodeMag.L3.Core.dll
+C:\Users\alper\source\repos\CodeMag.L3.TrackingSystem\CodeMag.L3.Core\bin\Debug\net6.0\CodeMag.L3.Core.pdb
+C:\Users\alper\source\repos\CodeMag.L3.TrackingSystem\CodeMag.L3.Core\obj\Debug\net6.0\CodeMag.L3.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\alper\source\repos\CodeMag.L3.TrackingSystem\CodeMag.L3.Core\obj\Debug\net6.0\CodeMag.L3.Core.AssemblyInfoInputs.cache
+C:\Users\alper\source\repos\CodeMag.L3.TrackingSystem\CodeMag.L3.Core\obj\Debug\net6.0\CodeMag.L3.Core.AssemblyInfo.cs
+C:\Users\alper\source\repos\CodeMag.L3.TrackingSystem\CodeMag.L3.Core\obj\Debug\net6.0\CodeMag.L3.Core.csproj.CoreCompileInputs.cache
+C:\Users\alper\source\repos\CodeMag.L3.TrackingSystem\CodeMag.L3.Core\obj\Debug\net6.0\CodeMag.L3.Core.dll
+C:\Users\alper\source\repos\CodeMag.L3.TrackingSystem\CodeMag.L3.Core\obj\Debug\net6.0\refint\CodeMag.L3.Core.dll
+C:\Users\alper\source\repos\CodeMag.L3.TrackingSystem\CodeMag.L3.Core\obj\Debug\net6.0\CodeMag.L3.Core.pdb
+C:\Users\alper\source\repos\CodeMag.L3.TrackingSystem\CodeMag.L3.Core\obj\Debug\net6.0\ref\CodeMag.L3.Core.dll
