@@ -51,4 +51,9 @@ Proje, **N-Tier (Katmanlı) Mimari** prensiplerine uygun olarak geliştirilmişt
 * **Circular Reference Handling:** Derin hiyerarşilerde sonsuz döngüyü önlemek için JSON serileştirme optimizasyonu yapılmıştır.
 * **Traceability:** Birim bazlı (L3) üretimden palet bazlı (L4) sevkiyat hazırlığına kadar tam izlenebilirlik sağlanmıştır.
 
+## ⚙️ Case Spesifik Çözüm Notları
+
+- **Hata Yönetimi & JSON:** `ReferenceHandler.IgnoreCycles` kullanımı ile döngüsel referanslar yönetilmiş, API'nin büyük veri setlerinde (Palet > Koli > Ürün) stabil çalışması sağlanmıştır.
+- **Veri Tutarlılığı:** Tüm ilişkiler EF Core üzerinden Foreign Key ve Navigation Property'ler ile kurgulanmış, veri bütünlüğü veritabanı seviyesinde korunmuştur.
+
 ---
